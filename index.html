@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>T-Shirt Order</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Customize Your T-Shirt</h1>
+    </header>
+
+    <main>
+        <div class="product-preview">
+            <h3>T-shirt</h3>
+            <img id="tshirt" src="shirt.jpg" alt="T-shirt">
+        </div>
+
+        <div class="options">
+            <label>Choose Color:</label>
+            <select id="color">
+                <option value="white">White</option>
+                <option value="black">Black</option>
+                <option value="red">Red</option>
+                <option value="blue">Blue</option>
+            </select>
+
+            <label>Choose Size:</label>
+            <select id="size">
+                <option>Small</option>
+                <option>Medium</option>
+                <option>Large</option>
+            </select>
+
+            <label>Design Style:</label>
+            <select id="design">
+                <option>Plain</option>
+                <option>Printed</option>
+            </select>
+
+            <button id="orderBtn">Order Now</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
